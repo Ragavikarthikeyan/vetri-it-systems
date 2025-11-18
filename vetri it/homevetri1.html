@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        
+        }
+ 
+        header{
+            background-color:white;
+            padding: 20px;
+           box-shadow: 0 6px 12px 0 rgba(0,0,0,0.3);
+        }
+         nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+           
+        }
+        .nav-links a:hover{
+            color:blue;
+            transform: scale(1.1);
+            text-decoration: underline;
+        }
+ 
+       .nav-links a{
+        color:black;
+        text-decoration: none;
+       }
+       .logoimg{
+        width: 80px;
+        height: 80px;
+       }
+ 
+ 
+       .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+       }
+ 
+       a{
+        color:black;
+        text-decoration: none;
+        font-size: 20px;
+        font-family: sans-serif;
+       }
+       .btn{
+        background-color:skyblue;
+
+        color:white;
+        padding: 10px;
+        border-radius: 5px;
+       }
+       body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #222;
+}
+
+.banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 80px 10%;
+  gap: 50px;
+}
+
+.banner-content h1 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.banner-content .highlight {
+  color: #0072ff;
+}
+.banner-content .company {
+  color: #0072ff;
+}
+
+.banner-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.stats div h3 {
+  color: #0072ff;
+  margin: 0;
+}
+
+.stats div p {
+  margin: 5px 0 0;
+  color: #333;
+}
+
+.cta-btn {
+  background: #0072ff;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  background: #005ed4;
+}
+
+.banner-image img {
+  width: 100%;
+  max-width: 500px;
+}
+.banner2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  padding: 80px 10%;
+  background: #fff;
+  color: #111;
+}
+
+.banner2-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.banner2-content h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.banner2-content .highlight {
+  color: #0072ff;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.features li img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e7f0ff;
+  padding: 8px;
+}
+.work{
+    text-align: center;
+    align-items: center;
+    font-size: 20px;
+}
+.process {
+    color:blue;
+}
+.footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  background-color: #0463ff;
+  color: #fff;
+  padding: 60px 10%;
+  align-items: start;
+}
+
+.footer-logo img {
+  width: 100px;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  background: #fff;
+  padding: 5px;
+}
+
+.footer-logo h2 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-social h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.footer-links ul,
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links ul li,
+.footer-contact ul li {
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-contact a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  text-decoration: underline;
+}
+
+.footer-social .social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social a {
+  color: #fff;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  color: #000;
+}
+.social-icons img {
+    width: 35px;
+    margin-right: 10px;
+  }
+
+
+      </style>
+</head>
+<body>
+      <header>
+        <nav>
+           <img src="images/vetrilogo.webp" class="logoimg">
+ 
+ 
+            <ul class="nav-links">
+                <li><a href="#">About as</a></li>
+                <li><a href="./webvetri.html">Web development</a></li>
+                <li><a href="./softwarevetri.html">Software Development</a></li>
+                <li><a href="#">Digital Marketing</a></li>
+                   <li><a href="#"class="btn">Enquiry</a></li>
+               
+            </ul>
+        </nav>
+    </header>
+    <section class="banner">
+  <div class="banner-content">
+    <h1><span class="highlight">Technology</span> is best when
+        <br>it brings people together.</h1>
+    <p>
+      At <span class="company">Vetri IT Systems</span>, we specialize in providing 
+      advanced technology solutions tailored to meet the unique needs of every business.
+    </p>
+
+    <div class="stats">
+      <div>
+        <h3>20+</h3>
+        <p>Projects</p>
+      </div>
+      <div>
+        <h3>20+</h3>
+        <p>Clients</p>
+      </div>
+      <div>
+        <h3>30+</h3>
+        <p>Technologies</p>
+      </div>
+    </div>
+
+    <button class="cta-btn">Get Started</button>
+  </div>
+
+  <div class="banner-image">
+    <img src="images/vetribanner1.webp" alt="People working on laptops">
+  </div>
+</section>
+<section class="banner2">
+  <div class="banner2-image">
+    <img src="images/vetribanner2.webp">
+  </div>
+
+  <div class="banner2-content">
+    <h2>Why We Are The <span class="highlight">Best</span><br> From Others?</h2>
+
+    <ul class="features">
+      <li>
+        <img src="images/vetri1.webp" alt="Calendar icon">
+        <span>On Time Delivery</span>
+      </li>
+      <li>
+        <img src="images/vetri2.png" alt="Quality icon">
+        <span>Quality Services</span>
+      </li>
+      <li>
+        <img src="images/vetri3.png" alt="Expertise icon">
+        <span>Expertise that Leads</span>
+      </li>
+      <li>
+        <img src="images/vetri4.png" alt="Affordable price icon">
+        <span>Affordable Price</span>
+      </li>
+      <li>
+        <img src="images/vetri5.png" alt="Support icon">
+        <span>Best Customer Support</span>
+      </li>
+      <li>
+        <img src="images/vetri6.png" alt="Results icon">
+        <span>Proven Results and happy clients</span>
+      </li>
+    </ul>
+  </div>
+</section>
+<div class="work">
+    <h3>Our <span class="process">Work Process</span></h3>
+    <p>Our innovative process combines cutting-edge technology with creative problem-solving,
+        <br> ensuring tailored solutions that drive efficiency and growth for our clients.</p>
+        <img src="images/vetriwork.webp">
+</div>
+
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="images/vetrilogo.webp" alt="Vetri IT Systems logo">
+    <h2>Vetri<br>IT Systems</h2>
+  </div>
+
+  <div class="footer-links">
+    <h3>Quick Links</h3>
+    <ul>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Web Development</a></li>
+      <li><a href="#">Software Development</a></li>
+      <li><a href="#">Digital Marketing</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-contact">
+    <h3>Contact Details</h3>
+    <ul>
+      <li>📞 8438558627, 8438558527</li>
+      <li>📧 business@vetriit.com</li>
+      <li>📍 VTS & VIS, April’s Complex,<br>Shanthi Complex, Surandai.</li>
+    </ul>
+  </div>
+
+  <div class="footer-social">
+    <h3>Follow Us</h3>
+    <div class="social-icons">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174883.png" alt="YouTube"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

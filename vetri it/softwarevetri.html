@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        
+        }
+ 
+        header{
+            background-color:white;
+            padding: 20px;
+           box-shadow: 0 6px 12px 0 rgba(0,0,0,0.3);
+        }
+         nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+           
+        }
+        .nav-links a:hover{
+            color:blue;
+            transform: scale(1.1);
+            text-decoration: underline;
+        }
+ 
+       .nav-links a{
+        color:black;
+        text-decoration: none;
+       }
+       .logoimg{
+        width: 80px;
+        height: 80px;
+       }
+ 
+ 
+       .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+       }
+ 
+       a{
+        color:black;
+        text-decoration: none;
+        font-size: 20px;
+        font-family: sans-serif;
+       }
+       .btn{
+        background-color:skyblue;
+
+        color:white;
+        padding: 10px;
+        border-radius: 5px;
+       }
+section#static {
+    width: 100%;
+    padding: 60px 5%;
+    box-sizing: border-box;
+}
+
+/* ---------- GRID LAYOUT ---------- */
+.section-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.section-title span {
+    color: #006CFF; /* Blue highlight */
+}
+
+/* ---------- TEXT ---------- */
+.section-text {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ---------- IMAGES ---------- */
+.section-img {
+    width: 100%;
+    max-width: 450px;
+}
+        .footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  background-color: #0463ff;
+  color: #fff;
+  padding: 60px 10%;
+  align-items: start;
+}
+
+.footer-logo img {
+  width: 100px;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  background: #fff;
+  padding: 5px;
+}
+
+.footer-logo h2 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-social h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.footer-links ul,
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links ul li,
+.footer-contact ul li {
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-contact a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  text-decoration: underline;
+}
+
+.footer-social .social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social a {
+  color: #fff;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  color: #000;
+}
+.social-icons img {
+    width: 35px;
+    margin-right: 10px;
+  }
+
+    </style>
+</head>
+<body>
+     <header>
+        <nav>
+           <img src="images/vetrilogo.webp" class="logoimg">
+ 
+ 
+            <ul class="nav-links">
+                     <a href="#">About Us</a>
+                <a href="./webvetri.html">Web development</a>
+                <li><a href="./softwarevetri.html">Software Development</a></li>
+                <li><a href="#">Digital Marketing</a></li>
+                   <li><a href="#"class="btn">Enquiry</a></li>
+               
+            </ul>
+        </nav>
+    </header>
+    <section id="static">
+
+    <!-- Static Website Block -->
+    <div class="section-container">
+        <div>
+            <h2 class="section-title"><span>Software</span>Development</h2>
+            <p class="section-text">
+                Software Development Services involve designing, creating, deploying,
+                 and maintaining software applications tailored to meet specific business needs.
+                  These services cover a range of offerings, including custom application development,
+                   software consulting, system integration, cloud solutions, and mobile or web app development.
+                   They enable businesses to optimize processes, improve efficiency, and deliver seamless user experiences
+                    by leveraging cutting-edge technologies and agile methodologies. A focus on scalability, security, and innovation
+                 ensures that the solutions align with evolving market demands and organizational goals.
+            </p>
+        </div>
+
+        <div>
+            <img src="images/sw1.gif" alt="Static Website Illustration" class="section-img">
+        </div>
+    </div>
+
+    <br><br>
+     <div class="section-container">
+         <div>
+            <img src="images/sw2.gif" alt="Static Website Illustration" class="section-img">
+        </div>
+    
+        <div>
+            <h2 class="section-title"><span>Native</span>Development</h2>
+            <p class="section-text">
+                Our Native App Development services offer end-to-end solutions to bring your app ideas to life.
+                 From concept and design to development and deployment, we build high-performance, user-friendly apps for iOS,
+                  Android, and cross-platform environments. Whether you're launching a startup or enhancing an existing business,
+                 our team ensures seamless functionality, modern UI/UX, and scalable architecture tailored to your goals.
+            </p>
+        </div>
+        </div>
+
+       
+
+    <br><br>
+    <div class="section-container">
+        <div>
+            <h2 class="section-title"><span>Hybrid</span>Development</h2>
+            <p class="section-text">
+               Our hybrid app development services combine the power of web and native technologies 
+               to deliver high-performance mobile apps that work seamlessly across both Android and iOS platforms.
+                We use modern frameworks like Flutter and React Native to create cost-effective, scalable,
+                and feature-rich applications, helping businesses reach a wider audience with a single codebase.
+            </p>
+        </div>
+
+        <div>
+            <img src="images/sw3.gif" alt="Static Website Illustration" class="section-img">
+        </div>
+    </div>
+
+    <br><br>
+    <div class="section-container">
+         <div>
+            <img src="images/sw4.gif" alt="Static Website Illustration" class="section-img">
+        </div>
+    
+        <div>
+            <h2 class="section-title"><span>Progressive Web App</span>Development</h2>
+            <p class="section-text">
+                Our Progressive Web App development services deliver fast, reliable, 
+                and engaging web experiences that work seamlessly across all devices. 
+                PWAs combine the best of web and mobile apps, offering offline access, push notifications, 
+                and app-like performance-without the need for an app store.
+                 We build PWAs that enhance user engagement and boost performance while reducing development costs.
+            </p>
+        </div>
+        </div>
+    </section>
+  <footer class="footer">
+  <div class="footer-logo">
+    <img src="images/vetrilogo.webp" alt="Vetri IT Systems logo">
+    <h2>Vetri<br>IT Systems</h2>
+  </div>
+
+  <div class="footer-links">
+    <h3>Quick Links</h3>
+    <ul>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Web Development</a></li>
+      <li><a href="#">Software Development</a></li>
+      <li><a href="#">Digital Marketing</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-contact">
+    <h3>Contact Details</h3>
+    <ul>
+      <li>📞 8438558627, 8438558527</li>
+      <li>📧 business@vetriit.com</li>
+      <li>📍 VTS & VIS, April’s Complex,<br>Shanthi Complex, Surandai.</li>
+    </ul>
+  </div>
+
+  <div class="footer-social">
+    <h3>Follow Us</h3>
+    <div class="social-icons">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174883.png" alt="YouTube"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+    </div>
+  </div>
+</footer>  
+</body>
+</html>
